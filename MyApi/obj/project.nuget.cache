@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "hBbTAbZwzb8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\abdal\\Documents\\Shopping App\\productsApi\\productsApi\\MyApi\\MyApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\abdal\\.nuget\\packages\\amazon.lambda.core\\3.3.0\\amazon.lambda.core.3.3.0.nupkg.sha512",
+    "C:\\Users\\abdal\\.nuget\\packages\\amazon.lambda.serialization.systemtextjson\\3.0.1\\amazon.lambda.serialization.systemtextjson.3.0.1.nupkg.sha512",
+    "C:\\Users\\abdal\\.nuget\\packages\\awssdk.core\\4.0.102.8\\awssdk.core.4.0.102.8.nupkg.sha512",
+    "C:\\Users\\abdal\\.nuget\\packages\\awssdk.dynamodbv2\\4.0.107\\awssdk.dynamodbv2.4.0.107.nupkg.sha512",
+    "C:\\Users\\abdal\\.nuget\\packages\\microsoft.netcore.app.crossgen2.win-x64\\10.0.13\\microsoft.netcore.app.crossgen2.win-x64.10.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}
