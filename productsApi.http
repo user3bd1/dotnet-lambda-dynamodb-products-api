@@ -1,6 +1,16 @@
 @productsApi_HostAddress = http://localhost:5150
 
-GET {{productsApi_HostAddress}}/weatherforecast/
+GET {{productsApi_HostAddress}}/products
+Accept: application/json
+
+###
+
+GET {{productsApi_HostAddress}}/products?limit=5
+Accept: application/json
+
+###
+
+GET {{productsApi_HostAddress}}/products/1
 Accept: application/json
 
 ###
